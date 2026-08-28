@@ -694,7 +694,10 @@ function Footer() {
   return (
     <footer className="relative px-6 py-10 text-center text-sm text-white/30">
       <div className="mx-auto mb-6 h-px w-full max-w-6xl bg-gradient-to-r from-transparent via-white/10 to-transparent" />
-      © 2026 The Instagram Playbook. Powered by Whop.
+      © 2026 The Instagram Playbook. Powered by Whop.{" "}
+      <a href="/ai-prompt-tool" className="underline underline-offset-2 hover:text-white/60">
+        Try the free AI Prompt Tool
+      </a>
     </footer>
   );
 }
