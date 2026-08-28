@@ -2,6 +2,12 @@
 // Based on the "Coach AI Operating System" blueprint: a reusable Coach Context
 // File plus a small library of complete prompt chains (not a bag of loose prompts).
 
+// TODO: replace with the real plan id from your Whop dashboard
+// (Products → create a one-time $49 plan → copy its plan_... id here).
+// Checkout will not work until this is a real plan id.
+export const COACH_CORE_PLAN_ID = "plan_REPLACE_WITH_COACH_CORE_PLAN_ID";
+export const COACH_CORE_PRICE = "$49";
+
 export type ContextFieldKey =
   | "niche"
   | "idealClient"
