@@ -1,4 +1,4 @@
-import { Link, createFileRoute } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { WhopCheckoutEmbed } from "@whop/checkout/react";
 import { CHAPTERS, FAQS, GROWTH_PLAN_ID, QUIZ_QUESTIONS, STARTER_PLAN_ID } from "#/lib/content";
@@ -119,21 +119,13 @@ function Nav(props: { onBuy: () => void }) {
           />
           <span className="font-semibold tracking-tight">The Instagram Playbook</span>
         </div>
-        <div className="flex items-center gap-3">
-          <Link
-            to="/jarvis"
-            className="rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-2 text-sm font-medium text-cyan-200 transition hover:bg-cyan-400/20"
-          >
-            Ask JARVIS
-          </Link>
-          <button
-            type="button"
-            onClick={props.onBuy}
-            className="rounded-full bg-gradient-to-r from-fuchsia-500 to-violet-500 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-fuchsia-500/20 transition hover:shadow-fuchsia-500/40 hover:opacity-90"
-          >
-            Get the guide
-          </button>
-        </div>
+        <button
+          type="button"
+          onClick={props.onBuy}
+          className="rounded-full bg-gradient-to-r from-fuchsia-500 to-violet-500 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-fuchsia-500/20 transition hover:shadow-fuchsia-500/40 hover:opacity-90"
+        >
+          Get the guide
+        </button>
       </div>
     </header>
   );
