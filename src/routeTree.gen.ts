@@ -10,33 +10,53 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as JarvisRouteImport } from './routes/jarvis'
+import { Route as ApiJarvisRouteImport } from './routes/api/jarvis'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const JarvisRoute = JarvisRouteImport.update({
+  id: '/jarvis',
+  path: '/jarvis',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiJarvisRoute = ApiJarvisRouteImport.update({
+  id: '/api/jarvis',
+  path: '/api/jarvis',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/jarvis': typeof JarvisRoute
+  '/api/jarvis': typeof ApiJarvisRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/jarvis': typeof JarvisRoute
+  '/api/jarvis': typeof ApiJarvisRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/jarvis': typeof JarvisRoute
+  '/api/jarvis': typeof ApiJarvisRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/jarvis' | '/api/jarvis'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/jarvis' | '/api/jarvis'
+  id: '__root__' | '/' | '/jarvis' | '/api/jarvis'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  JarvisRoute: typeof JarvisRoute
+  ApiJarvisRoute: typeof ApiJarvisRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +68,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/jarvis': {
+      id: '/jarvis'
+      path: '/jarvis'
+      fullPath: '/jarvis'
+      preLoaderRoute: typeof JarvisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/jarvis': {
+      id: '/api/jarvis'
+      path: '/api/jarvis'
+      fullPath: '/api/jarvis'
+      preLoaderRoute: typeof ApiJarvisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  JarvisRoute: JarvisRoute,
+  ApiJarvisRoute: ApiJarvisRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

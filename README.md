@@ -31,6 +31,17 @@ If you prefer not to use Tailwind CSS:
 4. Remove `@tailwindcss/vite` and `tailwindcss` from `package.json`
 
 
+## JARVIS (AI assistant)
+
+`/jarvis` is a voice-enabled AI assistant for Instagram growth questions, powered by Claude. The page streams replies from `/api/jarvis` (`src/routes/api/jarvis.ts`); JARVIS's persona and playbook knowledge live in `src/lib/jarvis.ts`.
+
+It needs an Anthropic API key:
+
+- Local dev: create `.dev.vars` with `ANTHROPIC_API_KEY=sk-ant-...`
+- Production: `npx wrangler secret put ANTHROPIC_API_KEY`
+
+Voice input uses the browser's Web Speech API (Chrome, Edge, Safari); on unsupported browsers the mic button is hidden and text chat still works. Replies are read aloud with the browser's built-in speech synthesis; toggle it with the "Voice on/off" button.
+
 ## Deploy to Cloudflare Workers
 
 This project uses the Cloudflare Vite plugin (configured in `vite.config.ts`) and `wrangler.jsonc`:
