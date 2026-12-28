@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Yandray Jacobs</title>
-<meta name="claude:search" content="Link-in-bio page for Yandray Jacobs, AI operator and creator, aimed at business owners in Aruba. Visitors pick the problem slowing their business down and see the fix, then open the Jireh AI &amp; Consultancy website, a WhatsApp chat, Instagram or LinkedIn. Black and white, with a colour portrait by a turquoise sea.">
+<meta name="claude:search" content="Link-in-bio page for Yandray Jacobs, AI operator and creator, aimed at business owners in Aruba. Visitors pick the problem slowing their business down and see the fix, then open the Jireh AI &amp; Consultancy website, a WhatsApp chat, Instagram or LinkedIn. Black, charcoal and steel gray, with a black-and-white portrait in a gym.">
 <meta name="description" content="What&rsquo;s slowing your business down? Yandray Jacobs builds AI assistants and websites for businesses in Aruba.">
 <meta property="og:title" content="Yandray Jacobs, AI operator &amp; creator">
 <meta property="og:description" content="What&rsquo;s slowing your business down? AI assistants and websites for businesses in Aruba.">
-<meta name="theme-color" content="#0b0c0c">
+<meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
 <style>
 /* Design tokens */
-:root{color-scheme:light dark;
- --ink:#0b0c0c;--white:#fff;--soft:#c2c5c5;
- --bg:light-dark(#fff,#17191a);--text:light-dark(#0b0c0c,#fff);--muted:light-dark(#4b4f50,#c2c5c5);--line:light-dark(#0b0c0c,#7f8485);
+/* Colours come from the photo: gym black, charcoal, steel, the white of the lights */
+:root{color-scheme:dark;
+ --ink:#000;--white:#fff;--soft:#b9bcbf;
+ --bg:#131415;--text:#fff;--muted:#b9bcbf;--line:#74787c;
  --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--gutter:24px;
  --fast:200ms;--open:300ms;--ease:cubic-bezier(.2,.7,.2,1)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--text);font:450 17px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3,p,ul{margin:0;padding:0}
@@ -29,10 +29,10 @@ a,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 :focus-visible{outline:3px solid currentColor;outline-offset:3px}
 svg{display:block;flex:none}
 
-/* Photo: the name sits on the sea, the black shirt runs into the black band */
-.photo{position:relative;background:var(--ink);color:var(--ink);overflow:hidden;container-type:inline-size}
-.photo img{display:block;width:100%;height:auto}
-.photo::after{content:"";position:absolute;inset:auto 0 0;height:20%;background:linear-gradient(transparent,var(--ink))}
+/* Photo: the name sits on the dark ceiling, the black shirt runs into the black band */
+.photo{position:relative;background:var(--ink);color:var(--white);overflow:hidden;container-type:inline-size}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:1146/1250;object-fit:cover;object-position:50% 30%}
+.photo::after{content:"";position:absolute;inset:auto 0 0;height:26%;background:linear-gradient(transparent,var(--ink))}
 .photo div{position:absolute;inset:max(5cqw,env(safe-area-inset-top)) var(--gutter) auto}
 h1{font-size:min(9.6cqw,76px);line-height:1;white-space:nowrap}
 .photo p{font-size:clamp(17px,4.6cqw,24px);font-weight:600;margin-top:4px}
@@ -91,7 +91,7 @@ footer p{flex-basis:100%;margin-top:var(--s1);font-weight:700}
 @media(min-width:900px){
  main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh}
  .photo{position:sticky;top:0;height:100vh}
- .photo img{height:100%;object-fit:cover;object-position:35% 0}
+ .photo img{height:100%;aspect-ratio:auto;object-position:50% 35%}
  .photo::after{height:12%}
  .side{--gutter:clamp(32px,4vw,64px)}
  .photo{--gutter:clamp(24px,3vw,48px)}
@@ -107,7 +107,7 @@ footer p{flex-basis:100%;margin-top:var(--s1);font-weight:700}
 <body>
 <main>
   <header class="photo">
-    <img src="sea.jpg" alt="Yandray Jacobs in glasses and a black T-shirt, looking out over a turquoise sea" width="1066" height="1075" fetchpriority="high">
+    <img src="gym.jpg" alt="Yandray Jacobs in a black sleeveless shirt, lifting a barbell in a dark gym" width="1146" height="2000" fetchpriority="high">
     <div><h1 translate="no">Yandray Jacobs</h1><p>AI operator &amp; creator</p></div>
   </header>
 
