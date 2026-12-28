@@ -11,19 +11,21 @@
 <meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gilda+Display&display=swap">
 <style>
 /* Design tokens */
 /* Colours come from the photo: gym black, charcoal, steel, the white of the lights */
 :root{color-scheme:dark;
- --ink:#000;--white:#fff;--soft:#b9bcbf;
- --bg:#131415;--text:#fff;--muted:#b9bcbf;--line:#74787c;
+ --ink:#000;--white:#fff;--soft:#d0d3d5;
+ --bg:#131415;--text:#fff;--muted:#d0d3d5;--line:#74787c;
  --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--gutter:24px;
  --fast:200ms;--open:300ms;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--text);font:450 17px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--text);font:400 18px/1.5 "Gilda Display",Georgia,serif;font-synthesis:none;-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3,p,ul{margin:0;padding:0}
-h1,h2{font-stretch:118%;font-weight:750;letter-spacing:-.035em}
+/* Gilda Display has one weight, so size and colour carry the hierarchy */
+h1,h2,h3,b{font-weight:400}
+h1,h2{letter-spacing:-.02em}
 a{color:inherit;text-decoration:none}
 a,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 :focus-visible{outline:3px solid currentColor;outline-offset:3px}
@@ -34,17 +36,17 @@ svg{display:block;flex:none}
 .photo img{display:block;width:100%;height:auto;aspect-ratio:1146/1250;object-fit:cover;object-position:50% 30%}
 .photo::after{content:"";position:absolute;inset:auto 0 0;height:26%;background:linear-gradient(transparent,var(--ink))}
 .photo div{position:absolute;inset:max(5cqw,env(safe-area-inset-top)) var(--gutter) auto}
-h1{font-size:min(9.6cqw,76px);line-height:1;white-space:nowrap}
-.photo p{font-size:clamp(17px,4.6cqw,24px);font-weight:600;margin-top:4px}
+h1{font-size:min(13cqw,96px);line-height:1;white-space:nowrap}
+.photo p{font-size:clamp(17px,4.6cqw,24px);margin-top:4px}
 
 /* Black band */
 .ask{background:var(--ink);color:var(--white);padding:var(--s1) var(--gutter) var(--s4)}
-h2{font-size:clamp(32px,9.4vw,40px);line-height:1.04}
+h2{font-size:clamp(36px,10.8vw,48px);line-height:1.08}
 .ask p{color:var(--soft);margin:var(--s2) 0 var(--s3);max-width:38ch;text-wrap:pretty}
-.btn{display:flex;align-items:center;gap:var(--s2);min-height:72px;padding:12px 20px;border:2px solid var(--white);font-weight:700;font-size:19px;line-height:1.25;transition:background-color var(--fast) var(--ease),color var(--fast) var(--ease)}
+.btn{display:flex;align-items:center;gap:var(--s2);min-height:72px;padding:12px 20px;border:2px solid var(--white);font-size:22px;line-height:1.25;transition:background-color var(--fast) var(--ease),color var(--fast) var(--ease)}
 .btn+.btn{margin-top:12px}
 .btn span{flex:1}
-.btn small{display:block;font-size:14px;font-weight:450}
+.btn small{display:block;font-size:16px}
 .btn.main{background:var(--white);color:var(--ink)}
 .ne{transition:transform var(--fast) var(--ease)}
 
@@ -53,25 +55,25 @@ h2{font-size:clamp(32px,9.4vw,40px);line-height:1.04}
 details{border-bottom:2px solid var(--line)}
 summary{display:flex;align-items:center;gap:var(--s2);min-height:68px;padding:var(--s2) 0;cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
-h3{flex:1;font-size:19px;font-weight:650;line-height:1.25;letter-spacing:-.01em;text-wrap:balance}
+h3{flex:1;font-size:20px;line-height:1.25;text-wrap:balance}
 .plus{position:relative;width:24px;height:24px;flex:none}
 .plus::before,.plus::after{content:"";position:absolute;inset:11px 3px;background:currentColor;transition:transform var(--open) var(--ease)}
 .plus::after{transform:rotate(90deg)}
 [open]>summary .plus::after{transform:rotate(0)}
 .fix{padding:0 0 var(--s2)}
 .fix p{color:var(--muted);max-width:48ch;text-wrap:pretty}
-.text{display:flex;align-items:center;min-height:48px;width:max-content;max-width:100%;font-weight:650}
+.text{display:flex;align-items:center;min-height:48px;width:max-content;max-width:100%}
 .text span{padding-bottom:2px;background:linear-gradient(currentColor,currentColor) 0 100%/100% 2px no-repeat;transition:background-size var(--fast) var(--ease)}
 
 /* Profiles */
 .people{display:grid;grid-template-columns:1fr 1fr;list-style:none;border-bottom:2px solid var(--line);margin:0 var(--gutter)}
 .people a{display:grid;gap:2px;height:100%;padding:var(--s3) 0;transition:opacity var(--fast)}
 .people li+li{border-left:2px solid var(--line);padding-left:var(--s2)}
-.people b{display:flex;align-items:center;gap:var(--s1);font-weight:700;margin-bottom:var(--s1)}
-.people span{font-size:16px;font-weight:600;overflow-wrap:anywhere}
-.people small{font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
-footer{display:flex;flex-wrap:wrap;column-gap:var(--s3);padding:var(--s2) var(--gutter) max(var(--s3),env(safe-area-inset-bottom));font-size:15px}
-footer p{flex-basis:100%;margin-top:var(--s1);font-weight:700}
+.people b{display:flex;align-items:center;gap:var(--s1);font-size:20px;margin-bottom:var(--s1)}
+.people span{font-size:17px;overflow-wrap:anywhere}
+.people small{font-size:16px;color:var(--muted);font-variant-numeric:tabular-nums}
+footer{display:flex;flex-wrap:wrap;column-gap:var(--s3);padding:var(--s2) var(--gutter) max(var(--s3),env(safe-area-inset-bottom));font-size:17px}
+footer p{flex-basis:100%;margin-top:var(--s1)}
 
 .btn:active{background:var(--ink);color:var(--white)}.btn:not(.main):active{background:var(--white);color:var(--ink)}
 .people a:active{opacity:.6}
@@ -87,7 +89,7 @@ footer p{flex-basis:100%;margin-top:var(--s1);font-weight:700}
  details::details-content{height:0;overflow:clip;transition:height var(--open) var(--ease),content-visibility var(--open) allow-discrete}
  details[open]::details-content{height:auto}
 }
-@media(max-width:359px){:root{--gutter:20px}.btn{font-size:18px;padding-inline:16px}.people span{font-size:14.5px}.people li+li{padding-left:12px}}
+@media(max-width:359px){:root{--gutter:20px}.btn{font-size:20px;padding-inline:16px}.people span{font-size:16px}.people li+li{padding-left:12px}}
 @media(min-width:900px){
  main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh}
  .photo{position:sticky;top:0;height:100vh}
@@ -96,11 +98,11 @@ footer p{flex-basis:100%;margin-top:var(--s1);font-weight:700}
  .side{--gutter:clamp(32px,4vw,64px)}
  .photo{--gutter:clamp(24px,3vw,48px)}
  .ask{padding-block:clamp(28px,5vh,64px) var(--s4)}
- h2{font-size:clamp(36px,3.6vw,56px)}
+ h2{font-size:clamp(42px,4.2vw,64px)}
  .btns{display:grid;grid-template-columns:1fr 1fr;gap:12px}.btn+.btn{margin:0}
- .btn{padding-inline:16px;gap:12px;font-size:18px}
+ .btn{padding-inline:16px;gap:12px;font-size:20px}
 }
-@media(min-width:900px) and (max-width:1179px){.btns{grid-template-columns:1fr}}
+@media(min-width:900px) and (max-width:1399px){.btns{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after,details::details-content{transition:none!important}}
 </style>
 </head>
