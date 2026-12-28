@@ -4,138 +4,170 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Yandray Jacobs</title>
-<meta name="claude:search" content="Link-in-bio page for Yandray Jacobs, AI operator and creator. Visitors tap through to the Jireh AI &amp; Consultancy website, a WhatsApp chat, Instagram or LinkedIn. A poster-style page: a black-and-white seaside portrait with the name in big white serif letters behind the head, then black and white bands of links.">
-<meta name="description" content="AI operator and creator in Aruba. Work with me at Jireh AI &amp; Consultancy.">
-<meta property="og:title" content="Yandray Jacobs">
-<meta property="og:description" content="AI operator and creator in Aruba. Work with me at Jireh AI &amp; Consultancy.">
-<meta name="theme-color" content="#08090a">
+<meta name="claude:search" content="Link-in-bio page for Yandray Jacobs, AI operator and creator, aimed at business owners in Aruba. Visitors pick the problem slowing their business down and see the fix, then open the Jireh AI &amp; Consultancy website, a WhatsApp chat, Instagram or LinkedIn. Black and white, with a colour portrait by a turquoise sea.">
+<meta name="description" content="What&rsquo;s slowing your business down? Yandray Jacobs builds AI assistants and websites for businesses in Aruba.">
+<meta property="og:title" content="Yandray Jacobs, AI operator &amp; creator">
+<meta property="og:description" content="What&rsquo;s slowing your business down? AI assistants and websites for businesses in Aruba.">
+<meta name="theme-color" content="#0b0c0c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700&family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
 <style>
 /* Design tokens */
 :root{color-scheme:light dark;
- --ink:#08090a;--paper:#fff;--soft:#bdbdbd;
- --bg:light-dark(#fff,#141516);--text:light-dark(#08090a,#fff);--line:light-dark(#08090a,#7d8082);
- --display:"Bodoni Moda",Didot,Georgia,serif;--body:"Schibsted Grotesk",Arial,sans-serif;
- --s1:4px;--s2:8px;--s3:16px;--s4:24px;--s5:32px;--s6:48px;
- --box:76px;--fast:200ms;--slow:700ms;--ease:cubic-bezier(.2,.7,.2,1)}
+ --ink:#0b0c0c;--white:#fff;--soft:#c2c5c5;
+ --bg:light-dark(#fff,#17191a);--text:light-dark(#0b0c0c,#fff);--muted:light-dark(#4b4f50,#c2c5c5);--line:light-dark(#0b0c0c,#7f8485);
+ --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--gutter:24px;
+ --fast:200ms;--open:300ms;--ease:cubic-bezier(.2,.7,.2,1)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--text);font:500 17px/1.45 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
-a{color:inherit;text-decoration:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
-p,h1,h2{margin:0}
+body{margin:0;background:var(--bg);color:var(--text);font:450 17px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}
+h1,h2{font-stretch:118%;font-weight:750;letter-spacing:-.035em}
+a{color:inherit;text-decoration:none}
+a,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 svg{display:block;flex:none}
 
-/* Photo with the name behind the head */
-.poster{position:relative;aspect-ratio:1066/1130;overflow:hidden;background:var(--ink)}
-.poster div{position:absolute;inset:0;container-type:inline-size;overflow:hidden}
-.poster img{position:absolute;inset:0;width:100%;height:100%}
-.poster div::after{content:"";position:absolute;inset:auto 0 0;height:22%;background:linear-gradient(transparent,var(--ink) 96%)}
-h1{position:absolute;inset:7.5cqw 0 auto;font:700 22.5cqw/.88 var(--display);font-variation-settings:"opsz" 20;letter-spacing:-.045em;color:var(--paper);text-align:center;white-space:nowrap}
-h1 span{display:block}h1 span+span{margin-left:-9cqw}
+/* Photo: the name sits on the sea, the black shirt runs into the black band */
+.photo{position:relative;background:var(--ink);color:var(--ink);overflow:hidden;container-type:inline-size}
+.photo img{display:block;width:100%;height:auto}
+.photo::after{content:"";position:absolute;inset:auto 0 0;height:20%;background:linear-gradient(transparent,var(--ink))}
+.photo div{position:absolute;inset:max(5cqw,env(safe-area-inset-top)) var(--gutter) auto}
+h1{font-size:min(9.6cqw,76px);line-height:1;white-space:nowrap}
+.photo p{font-size:clamp(17px,4.6cqw,24px);font-weight:600;margin-top:4px}
 
 /* Black band */
-.work{background:var(--ink);color:var(--paper);padding:var(--s1) var(--s4) var(--s5);display:grid;gap:var(--s4)}
-h2{font:600 clamp(32px,9vw,42px)/1.08 var(--display);font-variation-settings:"opsz" 20;letter-spacing:-.02em;text-wrap:balance}
-.work p{color:var(--soft);max-width:36ch;text-wrap:pretty}
+.ask{background:var(--ink);color:var(--white);padding:var(--s1) var(--gutter) var(--s4)}
+h2{font-size:clamp(32px,9.4vw,40px);line-height:1.04}
+.ask p{color:var(--soft);margin:var(--s2) 0 var(--s3);max-width:38ch;text-wrap:pretty}
+.btn{display:flex;align-items:center;gap:var(--s2);min-height:72px;padding:12px 20px;border:2px solid var(--white);font-weight:700;font-size:19px;line-height:1.25;transition:background-color var(--fast) var(--ease),color var(--fast) var(--ease)}
+.btn+.btn{margin-top:12px}
+.btn span{flex:1}
+.btn small{display:block;font-size:14px;font-weight:450}
+.btn.main{background:var(--white);color:var(--ink)}
+.ne{transition:transform var(--fast) var(--ease)}
 
-/* Main button: the black square grows to fill it (idea from 21st.dev "Arrow Fill Button") */
-.go{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;gap:var(--s3);min-height:80px;padding-left:20px;border:2px solid var(--paper);background:var(--paper);color:var(--ink);font-weight:700;font-size:20px;line-height:1.2;transition:color var(--fast) var(--ease)}
-.go::before{content:"";position:absolute;z-index:-1;inset:0;background:var(--ink);transform:translateX(calc(100% - var(--box)));transition:transform calc(var(--fast)*1.5) var(--ease)}
-.go>span:not(.arrow){flex:1}
-.go small{display:block;font-size:14px;font-weight:500;margin-top:2px}
-.go .arrow{width:var(--box);height:var(--box);color:var(--paper)}
+/* Problems */
+.problems{padding:var(--s1) var(--gutter) 0}
+details{border-bottom:2px solid var(--line)}
+summary{display:flex;align-items:center;gap:var(--s2);min-height:68px;padding:var(--s2) 0;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+h3{flex:1;font-size:19px;font-weight:650;line-height:1.25;letter-spacing:-.01em;text-wrap:balance}
+.plus{position:relative;width:24px;height:24px;flex:none}
+.plus::before,.plus::after{content:"";position:absolute;inset:11px 3px;background:currentColor;transition:transform var(--open) var(--ease)}
+.plus::after{transform:rotate(90deg)}
+[open]>summary .plus::after{transform:rotate(0)}
+.fix{padding:0 0 var(--s2)}
+.fix p{color:var(--muted);max-width:48ch;text-wrap:pretty}
+.text{display:flex;align-items:center;min-height:48px;width:max-content;max-width:100%;font-weight:650}
+.text span{padding-bottom:2px;background:linear-gradient(currentColor,currentColor) 0 100%/100% 2px no-repeat;transition:background-size var(--fast) var(--ease)}
 
-/* Arrow leaves, the next one arrives */
-.arrow{position:relative;flex:none;overflow:hidden;width:44px;height:44px}
-.arrow svg{position:absolute;inset:0;margin:auto;transition:transform calc(var(--fast)*1.5) var(--ease)}
-.arrow svg+svg{transform:translate(-260%,260%)}
+/* Profiles */
+.people{display:grid;grid-template-columns:1fr 1fr;list-style:none;border-bottom:2px solid var(--line);margin:0 var(--gutter)}
+.people a{display:grid;gap:2px;height:100%;padding:var(--s3) 0;transition:opacity var(--fast)}
+.people li+li{border-left:2px solid var(--line);padding-left:var(--s2)}
+.people b{display:flex;align-items:center;gap:var(--s1);font-weight:700;margin-bottom:var(--s1)}
+.people span{font-size:16px;font-weight:600;overflow-wrap:anywhere}
+.people small{font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+footer{display:flex;flex-wrap:wrap;column-gap:var(--s3);padding:var(--s2) var(--gutter) max(var(--s3),env(safe-area-inset-bottom));font-size:15px}
+footer p{flex-basis:100%;margin-top:var(--s1);font-weight:700}
 
-/* Text links: the line sweeps through (idea from 21st.dev "Line Hover Link") */
-.sweep{display:flex;align-items:center;gap:10px;min-height:44px;width:max-content;max-width:100%}
-.sweep span{padding-bottom:3px;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;transition:background-size var(--fast) var(--ease)}
-
-/* Link rows */
-.links{padding:0 var(--s4) max(var(--s4),env(safe-area-inset-bottom))}
-.links ul{list-style:none;margin:0;padding:0}
-.row{display:flex;align-items:center;gap:var(--s3);margin-inline:calc(var(--s4)*-1);padding:20px var(--s4);position:relative;transition:background-color var(--fast) var(--ease),color var(--fast) var(--ease)}
-.row::after{content:"";position:absolute;inset:auto var(--s4) 0;height:2px;background:var(--line)}
-.row .who{flex:1;overflow-wrap:anywhere;line-height:1.3}
-.row strong{display:block;font-size:21px}
-.count{text-align:right;font-size:14px;line-height:1.2}
-.count span{display:block;font:700 32px/1 var(--display);font-variation-settings:"opsz" 20;font-variant-numeric:lining-nums;margin-bottom:var(--s1)}
-.row .arrow{width:24px}
-footer{padding-top:var(--s3);font-size:15px}
-footer p{margin-top:var(--s2);font-weight:700}
-
-/* Press works on touch, hover only where there is a pointer */
-.go:active,.go:focus-visible{color:var(--paper)}.go:active::before,.go:focus-visible::before{transform:none}
-.row:active{background:var(--text);color:var(--bg)}
+.btn:active{background:var(--ink);color:var(--white)}.btn:not(.main):active{background:var(--white);color:var(--ink)}
+.people a:active{opacity:.6}
 @media(hover:hover){
- .go:hover{color:var(--paper)}.go:hover::before{transform:none}
- .row:hover{background:var(--text);color:var(--bg)}
- .go:hover .arrow svg,.row:hover .arrow svg{transform:translate(260%,-260%)}
- .go:hover .arrow svg+svg,.row:hover .arrow svg+svg{transform:none}
- .sweep:hover span{background-size:0 1px;background-position:100% 100%}
+ .btn.main:hover{background:var(--ink);color:var(--white)}.btn:not(.main):hover{background:var(--white);color:var(--ink)}
+ .btn:hover .ne{transform:translate(4px,-4px)}
+ summary:hover .plus{transform:scale(1.25)}
+ .text:hover span,.people a:hover span{background-size:0 2px}
+ .people a:hover span{text-decoration:underline;text-underline-offset:4px}
 }
-@media(max-width:359px){:root{--box:56px}.go{gap:12px;padding-left:14px}.go small{font-size:13px}.row{gap:10px}.row>svg{display:none}}
-@media(min-width:860px){
- main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(380px,1fr);min-height:100vh}
- .poster{aspect-ratio:auto;overflow:visible}
- .poster div{position:sticky;inset:0 0 auto;aspect-ratio:1066/1130}
- .side{display:grid;grid-template-rows:auto 1fr;--s4:clamp(32px,4vw,56px)}
- .work{padding-block:clamp(40px,9vh,96px) var(--s6);gap:24px}
- h2{font-size:clamp(38px,3.8vw,56px)}
+@supports(interpolate-size:allow-keywords){
+ :root{interpolate-size:allow-keywords}
+ details::details-content{height:0;overflow:clip;transition:height var(--open) var(--ease),content-visibility var(--open) allow-discrete}
+ details[open]::details-content{height:auto}
 }
-@media(prefers-reduced-motion:no-preference){
- h1 span{animation:rise var(--slow) var(--ease) backwards}h1 span+span{animation-delay:90ms}
- @keyframes rise{from{transform:translateY(45%);opacity:0}}
+@media(max-width:359px){:root{--gutter:20px}.btn{font-size:18px;padding-inline:16px}.people span{font-size:14.5px}.people li+li{padding-left:12px}}
+@media(min-width:900px){
+ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh}
+ .photo{position:sticky;top:0;height:100vh}
+ .photo img{height:100%;object-fit:cover;object-position:35% 0}
+ .photo::after{height:12%}
+ .side{--gutter:clamp(32px,4vw,64px)}
+ .photo{--gutter:clamp(24px,3vw,48px)}
+ .ask{padding-block:clamp(28px,5vh,64px) var(--s4)}
+ h2{font-size:clamp(36px,3.6vw,56px)}
+ .btns{display:grid;grid-template-columns:1fr 1fr;gap:12px}.btn+.btn{margin:0}
+ .btn{padding-inline:16px;gap:12px;font-size:18px}
 }
-@media(prefers-reduced-motion:reduce){*,*::before{transition:none!important}}
+@media(min-width:900px) and (max-width:1179px){.btns{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after,details::details-content{transition:none!important}}
 </style>
 </head>
 <body>
 <main>
-  <header class="poster"><div>
-    <img src="photo.jpg" alt="Yandray Jacobs by the sea in Aruba, wearing glasses and a black T-shirt" width="1066" height="1130" fetchpriority="high">
-    <h1 translate="no"><span>Yandray</span> <span>Jacobs</span></h1>
-    <!-- Same photo with only the head kept, so the name sits behind the curls -->
-    <img src="head.webp" alt="" width="1066" height="1130">
-  </div></header>
+  <header class="photo">
+    <img src="sea.jpg" alt="Yandray Jacobs in glasses and a black T-shirt, looking out over a turquoise sea" width="1066" height="1075" fetchpriority="high">
+    <div><h1 translate="no">Yandray Jacobs</h1><p>AI operator &amp; creator</p></div>
+  </header>
 
   <div class="side">
-    <section class="work">
-      <h2>AI operator &amp; creator</h2>
-      <p>I build AI assistants and websites for businesses in Aruba, so no customer message goes unanswered.</p>
-      <a class="go" href="https://jirehaiconsultancy.com/">
-        <svg width="20" height="38" viewBox="391 258 297 562" aria-hidden="true"><path fill="currentColor" d="M391 482h50v288l-50 50zM638 597h50V258l-50 50z"/><path fill="none" stroke="currentColor" stroke-width="50" stroke-linecap="round" d="M416 482a82 82 0 0 1 164 0v115M663 597a82 82 0 0 1-164 0V482"/></svg>
-        <span>Work with me<small translate="no">Jireh AI &amp; Consultancy</small></span><span class="arrow" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18 18 6M8 6h10v10"/></svg><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18 18 6M8 6h10v10"/></svg></span>
-      </a>
-      <a class="sweep" href="https://wa.me/2977436211?text=Hi%20Yandray%2C%20I%27d%20like%20to%20book%20a%20free%20demo."><span>Book a free demo on WhatsApp</span></a>
+    <section class="ask">
+      <h2>What&rsquo;s slowing your business down?</h2>
+      <p>I help businesses in Aruba fix it with AI assistants, automation and websites.</p>
+      <div class="btns">
+        <a class="btn main" href="https://jirehaiconsultancy.com/">
+          <span>Work with me<small translate="no">Jireh AI &amp; Consultancy</small></span><svg class="ne" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg>
+        </a>
+        <a class="btn" href="https://wa.me/2977436211?text=Hi%20Yandray%2C%20I%27d%20like%20to%20book%20a%20free%20demo.">
+          <span>Free 15-minute demo<small>Message me on WhatsApp</small></span><svg class="ne" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg>
+        </a>
+      </div>
     </section>
 
-    <section class="links" aria-label="Social profiles and contact">
-      <!-- Follower counts are typed in by hand (checked 2026-12-28); update them as they grow. -->
-      <ul>
-        <li><a class="row" href="https://www.instagram.com/yandray_jacobs/">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>
-          <span class="who"><strong>Instagram</strong><span translate="no">@yandray_jacobs</span></span>
-          <span class="count"><span>344</span>followers</span><span class="arrow" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18 18 6M8 6h10v10"/></svg><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18 18 6M8 6h10v10"/></svg></span>
-        </a></li>
-        <li><a class="row" href="https://www.linkedin.com/in/yandray-jacobs-a61923431">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v6M8 7.200v.6M12 17v-6M12 14c0-4 5-4 5 0v3"/></svg>
-          <span class="who"><strong>LinkedIn</strong><span translate="no">Yandray Jacobs</span></span>
-          <span class="count"><span>1</span>follower</span><span class="arrow" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18 18 6M8 6h10v10"/></svg><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18 18 6M8 6h10v10"/></svg></span>
-        </a></li>
-      </ul>
-      <footer>
-        <a class="sweep" href="mailto:contact@jirehaiconsultancy.com"><span>contact@jirehaiconsultancy.com</span></a>
-        <a class="sweep" href="tel:+2977436211"><span>+297&nbsp;743&nbsp;6211</span></a>
-        <p>All for His glory.</p>
-      </footer>
+    <section class="problems" aria-label="Problems I solve">
+      <details name="problem" open>
+        <summary><h3>Customers message when we&rsquo;re closed</h3><span class="plus" aria-hidden="true"></span></summary>
+        <div class="fix"><p>An AI assistant answers them on WhatsApp in seconds, day and night, in English, Spanish, Dutch and Papiamento. It hands the chat to you when a person is needed.</p>
+        <a class="text" href="https://wa.me/2977436211?text=Hi%20Yandray%2C%20customers%20message%20us%20when%20we%27re%20closed.%20Can%20you%20help%3F"><span>Ask me about this on WhatsApp</span></a></div>
+      </details>
+      <details name="problem">
+        <summary><h3>My website brings in no customers</h3><span class="plus" aria-hidden="true"></span></summary>
+        <div class="fix"><p>You get a fast website designed for phones first and easy to find on Google, with WhatsApp and booking buttons on every page.</p>
+        <a class="text" href="https://wa.me/2977436211?text=Hi%20Yandray%2C%20my%20website%20brings%20in%20no%20customers.%20Can%20you%20help%3F"><span>Ask me about this on WhatsApp</span></a></div>
+      </details>
+      <details name="problem">
+        <summary><h3>My team loses hours to admin</h3><span class="plus" aria-hidden="true"></span></summary>
+        <div class="fix"><p>Data entry, invoicing, reminders and follow-ups run on their own, between the apps you already use.</p>
+        <a class="text" href="https://wa.me/2977436211?text=Hi%20Yandray%2C%20my%20team%20loses%20hours%20to%20admin.%20Can%20you%20help%3F"><span>Ask me about this on WhatsApp</span></a></div>
+      </details>
+      <details name="problem">
+        <summary><h3>Leads go cold before I reply</h3><span class="plus" aria-hidden="true"></span></summary>
+        <div class="fix"><p>Every lead gets a follow-up and a reminder, without extra hours for you.</p>
+        <a class="text" href="https://wa.me/2977436211?text=Hi%20Yandray%2C%20my%20leads%20go%20cold%20before%20I%20reply.%20Can%20you%20help%3F"><span>Ask me about this on WhatsApp</span></a></div>
+      </details>
+      <details name="problem">
+        <summary><h3>I don&rsquo;t know where to start with AI</h3><span class="plus" aria-hidden="true"></span></summary>
+        <div class="fix"><p>You get hands-on training on your real tasks, and a clear plan for what to automate.</p>
+        <a class="text" href="https://wa.me/2977436211?text=Hi%20Yandray%2C%20I%20don%27t%20know%20where%20to%20start%20with%20AI.%20Can%20you%20help%3F"><span>Ask me about this on WhatsApp</span></a></div>
+      </details>
     </section>
+
+    <!-- Follower counts are typed in by hand (checked 2026-12-28); update them as they grow. -->
+    <ul class="people">
+      <li><a href="https://www.instagram.com/yandray_jacobs/">
+        <b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>Instagram</b>
+        <span translate="no">@yandray_jacobs</span><small>344 followers</small></a></li>
+      <li><a href="https://www.linkedin.com/in/yandray-jacobs-a61923431">
+        <b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v6M8 7.200v.6M12 17v-6M12 14c0-4 5-4 5 0v3"/></svg>LinkedIn</b>
+        <span translate="no">Yandray Jacobs</span><small>1 follower</small></a></li>
+    </ul>
+
+    <footer>
+      <a class="text" href="mailto:contact@jirehaiconsultancy.com"><span>contact@jirehaiconsultancy.com</span></a>
+      <a class="text" href="tel:+2977436211"><span>+297&nbsp;743&nbsp;6211</span></a>
+      <p>All for His glory.</p>
+    </footer>
   </div>
 </main>
 </body>
