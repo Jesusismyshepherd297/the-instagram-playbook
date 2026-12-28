@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Yandray Jacobs</title>
-<meta name="claude:search" content="Link-in-bio page for Yandray Jacobs, AI operator and creator, aimed at business owners in Aruba. Visitors pick the problem slowing their business down and see the fix, then open the Jireh AI &amp; Consultancy website, a WhatsApp chat, Instagram or LinkedIn. Black, charcoal and steel gray, with a black-and-white portrait in a gym.">
+<meta name="claude:search" content="Link-in-bio page for Yandray Jacobs, AI operator and creator, aimed at business owners in Aruba. Visitors pick the problem slowing their business down and see the fix, then open the Jireh AI &amp; Consultancy website, a WhatsApp chat, Instagram or LinkedIn. Black, charcoal and steel gray with a green WhatsApp button, with a black-and-white portrait in a gym.">
 <meta name="description" content="What&rsquo;s slowing your business down? Yandray Jacobs builds AI assistants and websites for businesses in Aruba.">
 <meta property="og:title" content="Yandray Jacobs, AI operator &amp; creator">
 <meta property="og:description" content="What&rsquo;s slowing your business down? AI assistants and websites for businesses in Aruba.">
@@ -16,7 +16,7 @@
 /* Design tokens */
 /* Colours come from the photo: gym black, charcoal, steel, the white of the lights */
 :root{color-scheme:dark;
- --ink:#000;--white:#fff;--soft:#d0d3d5;
+ --ink:#000;--green:#25d366;--white:#fff;--soft:#d0d3d5;
  --bg:#131415;--text:#fff;--muted:#d0d3d5;--line:#74787c;
  --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--gutter:24px;
  --fast:200ms;--open:300ms;--ease:cubic-bezier(.2,.7,.2,1)}
@@ -48,6 +48,7 @@ h2{font-size:clamp(36px,10.8vw,48px);line-height:1.08}
 .btn span{flex:1}
 .btn small{display:block;font-size:15px}
 .btn.main{background:var(--white);color:var(--ink)}
+.btn.wa{background:var(--green);border-color:var(--green);color:var(--ink)}
 .ne{transition:transform var(--fast) var(--ease)}
 
 /* Problems */
@@ -75,10 +76,10 @@ h3{flex:1;font-size:19px;line-height:1.25;text-wrap:balance}
 footer{display:flex;flex-wrap:wrap;column-gap:var(--s3);padding:var(--s2) var(--gutter) max(var(--s3),env(safe-area-inset-bottom));font-size:16px}
 footer p{flex-basis:100%;margin-top:var(--s1)}
 
-.btn:active{background:var(--ink);color:var(--white)}.btn:not(.main):active{background:var(--white);color:var(--ink)}
+.btn:active{background:var(--ink);color:var(--white)}.btn.wa:active{background:var(--ink);color:var(--green)}
 .people a:active{opacity:.6}
 @media(hover:hover){
- .btn.main:hover{background:var(--ink);color:var(--white)}.btn:not(.main):hover{background:var(--white);color:var(--ink)}
+ .btn.main:hover{background:var(--ink);color:var(--white)}.btn.wa:hover{background:var(--ink);color:var(--green)}
  .btn:hover .ne{transform:translate(4px,-4px)}
  summary:hover .plus{transform:scale(1.25)}
  .text:hover span,.people a:hover span{background-size:0 2px}
@@ -89,7 +90,9 @@ footer p{flex-basis:100%;margin-top:var(--s1)}
  details::details-content{height:0;overflow:clip;transition:height var(--open) var(--ease),content-visibility var(--open) allow-discrete}
  details[open]::details-content{height:auto}
 }
-@media(max-width:359px){:root{--gutter:20px}.btn{font-size:18px;padding-inline:16px}.people span{font-size:15px}.people b{font-size:17px}.people li+li{padding-left:12px}}
+@media(max-width:479px){.btn{padding-inline:14px;gap:12px}}
+@media(max-width:389px){.btn{font-size:18px}}
+@media(max-width:359px){:root{--gutter:20px}.btn .ne{display:none}.people span{font-size:15px}.people b{font-size:17px}.people li+li{padding-left:12px}}
 @media(min-width:900px){
  main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh}
  .photo{position:sticky;top:0;height:100vh}
@@ -119,9 +122,11 @@ footer p{flex-basis:100%;margin-top:var(--s1)}
       <p>I help businesses in Aruba fix it with AI assistants, automation and websites.</p>
       <div class="btns">
         <a class="btn main" href="https://jirehaiconsultancy.com/">
+          <svg class="mark" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M0 0h44v44H0z"/><svg x="14" y="7" width="16" height="30" viewBox="391 258 297 562"><path fill="#fff" d="M391 482h50v288l-50 50zM638 597h50V258l-50 50z"/><path fill="none" stroke="#fff" stroke-width="50" stroke-linecap="round" d="M416 482a82 82 0 0 1 164 0v115M663 597a82 82 0 0 1-164 0V482"/></svg></svg>
           <span>Work with me<small translate="no">Jireh AI &amp; Consultancy</small></span><svg class="ne" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg>
         </a>
-        <a class="btn" href="https://wa.me/2977436211?text=Hi%20Yandray%2C%20I%27d%20like%20to%20book%20a%20free%20demo.">
+        <a class="btn wa" href="https://wa.me/2977436211?text=Hi%20Yandray%2C%20I%27d%20like%20to%20book%20a%20free%20demo.">
+          <svg class="mark" width="44" height="44" viewBox="-3 -3 30 30" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
           <span>Free 15-minute demo<small>Message me on WhatsApp</small></span><svg class="ne" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg>
         </a>
       </div>
